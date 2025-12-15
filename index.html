@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I'm Sorry Donika</title>
+
+<style>
+body{
+  margin:0;
+  font-family:'Georgia',serif;
+  background:linear-gradient(to bottom,#fbeaea,#fff);
+  text-align:center;
+  color:#333;
+  overflow-x:hidden;
+}
+
+.container{
+  padding:50px 20px;
+  max-width:800px;
+  margin:auto;
+}
+
+h1{
+  color:#c0392b;
+  font-size:2.4em;
+}
+
+p{
+  font-size:1.1em;
+  line-height:1.8;
+  margin:20px 0;
+}
+
+.signature{
+  margin-top:40px;
+  font-size:1.2em;
+  color:#c0392b;
+}
+
+.heart{
+  position:fixed;
+  top:-10px;
+  font-size:18px;
+  animation:fall linear infinite;
+  opacity:0.6;
+}
+
+@keyframes fall{
+  to{ transform:translateY(100vh); opacity:0; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>I’m really sorry, Donika 🤍</h1>
+
+  <p>
+    Mujhe pata hai ki main tumse roz-roz ladai karta hoon,  
+    aur kai baar bina soche kuch baatein bol deta hoon.
+  </p>
+
+  <p>
+    Mera intention kabhi tumhe hurt karna nahi hota,  
+    lekin phir bhi meri baaton se tumhe dukh milta hai —  
+    aur uske liye main dil se maafi maangta hoon.
+  </p>
+
+  <p>
+    Main maanta hoon ki galti meri hai.  
+    Ab se main koshish karunga ki gusse mein react na karun,  
+    baat ko samajhne ki koshish karun,  
+    aur tumhari feelings ko pehle rakhun.
+  </p>
+
+  <p>
+    Tum mere liye important ho,  
+    isliye main apna behaviour change karna chahta hoon —  
+    sirf bolne ke liye nahi, sach mein.
+  </p>
+
+  <p>
+    Bas itna kehna tha…  
+    <strong>I’m really sorry.</strong>
+  </p>
+
+  <div class="signature">
+    — Deepender
+  </div>
+</div>
+
+<script>
+for(let i=0;i<25;i++){
+  let h=document.createElement("div");
+  h.className="heart";
+  h.innerHTML="🤍";
+  h.style.left=Math.random()*100+"vw";
+  h.style.animationDuration=(4+Math.random()*4)+"s";
+  document.body.appendChild(h);
+}
+</script>
+
+</body>
+</html>
